@@ -3,13 +3,13 @@ on: push
 
 jobs: 
   Hello job:
-    run-on: ubuntu_latest
+    run-on: ubuntu-latest
     steps:
       - name: "Welcome"
         run: echo "Welcome to the code step by step"
 
   bye job:
-    run-on: ubuntu_latest
+    run-on: ubuntu-latest
     steps:
       - name: "bye"
         run: echo "Bye code step by step"
